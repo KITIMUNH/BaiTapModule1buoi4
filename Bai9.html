@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        li{
+            display: inline-block;
+            border: 1px solid ;
+            text-align: center;
+            width: 30%;
+            padding: 15px;
+            vertical-align: top;
+            height: 150px;
+
+        }
+        @media(max-width: 500px){
+            ul{
+                display: block;
+                justify-content: center;
+            }
+            li{
+                width: 300px;
+                margin: auto;
+                margin-top: 20px;
+                display: block;
+                height: 200px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h2 style="text-align: center;">Danh sách sản phẩm nổi bật</h2>
+        <ul style="display: block;">
+            <li>
+                <h3 style="text-align: center;">Laptop gaming cao cấp</h3>
+                <div>Hiệu năng vượt trội, màn hình 144Hz cho trải nghiệm  chơi game mượt mà</div>
+                <div style="color: red; text-align: center;">25.000.000VNĐ</div>
+                <button style="color: white; background-color: blue;">Mua ngay</button>
+            </li>
+            <li>
+                <h3 style="text-align: center;">Điện thoại chụp ảnh khủng</h3>
+                <div>Camera 108MP, pin trâu 5000 mAh, sạc nhang 65W</div>
+                <div style="color: red; text-align: center;">12.500.000VNĐ</div>
+                <button style="color: white; background-color: blue;">Mua ngay</button>
+            </li>
+            <li>
+                <h3 style="text-align: center;">Tai nghe chống ồn chủ động</h3>
+                <div>Cách âm tuệt đối, âm thanh vòm 360 độ, nghe nhạc cự đã</div>
+                <div style="color: red; text-align: center;">4.200.000VNĐ</div>
+                <button style="color: white; background-color: blue;">Mua ngay</button>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
